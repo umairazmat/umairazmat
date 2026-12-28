@@ -2,122 +2,73 @@
 
 # Umair Azmat
 
-**Full-Stack & AI Engineer · Technical Educator · Open-Source Builder**
+**Full-Stack Software Engineer · AI & Automation · Technical Educator**
 
-### Get Found. Automate. Convert. Scale.
+*Get Found. Automate. Convert. Scale.*
 
-Building production software, AI-powered systems and automation that solve real business problems.
+[![Website — umairazmat.com](https://img.shields.io/badge/Website-umairazmat.com-000080?style=flat-square&logo=googlechrome&logoColor=white)](https://umairazmat.com/)
+[![LinkedIn — Umair Azmat](https://img.shields.io/badge/LinkedIn-Umair%20Azmat-50C878?style=flat-square&logo=linkedin&logoColor=000080)](https://www.linkedin.com/in/umairazmat/)
 
-[![Website](https://img.shields.io/badge/Website-umairazmat.com-000080?style=for-the-badge&logo=googlechrome&logoColor=white)](https://umairazmat.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-000080?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umairazmat/)
-[![Medium](https://img.shields.io/badge/Medium-Read-50C878?style=for-the-badge&logo=medium&logoColor=000080)](https://medium.com/@umairazmatt)
-[![Email](https://img.shields.io/badge/Email-Let's_Talk-50C878?style=for-the-badge&logo=gmail&logoColor=000080)](mailto:umairazmatcareer@gmail.com)
-
-**3+ years of professional engineering · 500+ students trained · Stanford Code in Place 2025 & 2026**
-
-Lahore, Pakistan · Collaborating across borders
+📍 Lahore, Pakistan · Open to global collaboration
 
 </div>
 
----
+## 👋 About me
 
-## About Me
+I'm Umair Azmat, a full-stack software engineer at Venturetronics, building production web applications, APIs, real-time systems and AI-powered features. I'm also a technical educator who enjoys sharing what I've learned.
 
-I'm a software engineer working at the intersection of **full-stack development, artificial intelligence, automation and digital business growth**.
+**In tech since 2017 · 3+ years of full-time software engineering · 500+ students taught · Stanford Code in Place, 2025 & 2026**
 
-My professional experience includes production software for electric mobility, real-time telemetry, enterprise platforms and AI-powered applications. I enjoy taking ideas from requirements and architecture through implementation, deployment and continuous improvement.
+My journey started with WordPress and digital marketing in 2017, progressed through MERN stack development and teaching, and grew into production software engineering in 2023. Today, I'm bringing engineering, AI automation and search visibility together to solve business problems.
 
-Outside engineering, I teach technology, contribute educational resources and explore how businesses can use AI, search visibility and software to solve everyday problems.
+## 🛠️ What I work on
 
-I believe technology should be useful, reliable and easy to maintain—not complicated for its own sake.
+- **Full-stack engineering:** React, Next.js, Angular, TypeScript, Node.js, NestJS, Python, FastAPI, PostgreSQL, MongoDB, REST APIs and WebSockets.
+- **Cloud & architecture:** AWS, Docker, CI/CD, system design, authentication and role-based access control.
+- **AI & automation:** LLM integrations, AI-powered applications, chatbots and automated workflows; developing deeper skills in AI agents, Model Context Protocol (MCP) and retrieval-augmented generation (RAG).
+- **Search & growth:** technical search engine optimization (SEO), keyword research, generative engine optimization (GEO), answer engine optimization (AEO) and AI search visibility.
 
-## What I Do
+## 🚀 Selected work
 
-| Area | Focus |
+| Project | What it does |
 | :--- | :--- |
-| **Software Engineering** | Full-stack web applications, SaaS, APIs, dashboards and real-time systems |
-| **AI & Automation** | AI integrations, intelligent workflows, chatbots and AI agent development |
-| **Search & Digital Growth** | Technical SEO, niche research, GEO, AEO and AI search visibility |
-| **Cloud & Infrastructure** | AWS, Docker, CI/CD, deployment and scalable architecture |
-| **Technical Education** | Mentorship, web development training and accessible technical content |
-| **Open Source & Products** | Developer resources, practical tools and independent software products |
+| EV Charging Station Management System | Charging infrastructure management and real-time dashboards |
+| EV Diagnostics & Telemetry Platform | Live device data, diagnostics and monitoring |
+| Enterprise Real Estate Platform | Property management and business workflows |
+| IELTS Bands Master | AI-assisted writing evaluation and feedback |
+| Rescure | AI-powered emergency response hackathon project |
+| [SMIT-WMA-6-A](https://github.com/umairazmat/SMIT-WMA-6-A) | Open-source MERN stack course materials and examples |
 
-## Selected Work
+*Production work may be confidential. Public projects and experiments: [GitHub repositories](https://github.com/umairazmat?tab=repositories) · [Devpost](https://devpost.com/umairazmatdev).*
 
-| Project | Domain | Technologies |
-| :--- | :--- | :--- |
-| **EV Charging Station Management System** | Electric mobility and smart infrastructure | React, Next.js, Node.js, MongoDB, WebSockets |
-| **EV Diagnostics & Telemetry Platform** | Automotive and embedded systems | React, TypeScript, FastAPI, WebSockets |
-| **Enterprise Real Estate Platform** | PropTech and enterprise software | Angular, Node.js, REST APIs |
-| **IELTS Bands Master** | AI and educational technology | Streamlit, Transformers, spaCy, Hugging Face |
-| **Rescure** | AI and emergency response | React Native, Rhymes.AI, GitHub |
+## 🔭 What I'm building towards
 
-> Some professional projects are confidential. I can discuss relevant experience and non-confidential architecture or engineering decisions without exposing proprietary code or client data.
+- **AI-native CRM** — designing an MCP-enabled system for leads, follow-ups and sales opportunities.
+- **UmairAzmat.com 2.0** — rebuilding my personal website around discoverability, technical content and business growth.
+- **Open-source education** — refreshing MERN resources and exploring practical AI automation tools.
 
-## Currently Building & Exploring
+## 🎓 Education & recognition
 
-| Initiative | Focus | Status |
-| :--- | :--- | :--- |
-| **AI-native Personal CRM** | Lead capture, follow-ups, opportunity management and MCP-enabled workflows | MVP planning |
-| **UmairAzmat.com 2.0** | Personal brand, technical SEO, GEO, AEO, AI visibility and lead generation | Revamp planned |
-| **AI Automation Lab** | Practical lead automation, CRM workflows, assistants and business use cases | Exploring |
-| **Open-Source Education** | Refreshing and expanding MERN learning resources | Existing repository; refresh planned |
-
-## Open Source & Community
-
-- [**SMIT-WMA-6-A**](https://github.com/umairazmat/SMIT-WMA-6-A) — MERN stack course materials and examples from my time teaching at Saylani Mass IT Training.
-- [**Explore my repositories**](https://github.com/umairazmat?tab=repositories) — software projects, experiments and learning resources.
-- Interested in building accessible developer tools, AI integrations and practical open-source applications.
-
-## Technical Toolkit
-
-**Technologies I work with**
-
-| Category | Technologies |
-| :--- | :--- |
-| Languages | JavaScript, TypeScript, Python, SQL, C# |
-| Frontend | React, Next.js, Angular, Redux, Tailwind CSS, Vite |
-| Backend | Node.js, Express, NestJS, FastAPI, REST APIs, WebSockets |
-| Databases & ORM | PostgreSQL, MongoDB, Prisma, TypeORM |
-| Cloud & DevOps | AWS, Docker, Git, GitHub Actions, CI/CD |
-| AI & Applications | OpenAI APIs, LLM integration, Streamlit, Hugging Face |
-| Desktop & Architecture | Electron, modular architecture, authentication, RBAC |
-
-**Currently deepening my knowledge:** AI agents, Model Context Protocol (MCP), retrieval-augmented generation (RAG), cloud architecture, system design and intelligent automation.
-
-## Education, Credentials & Mentorship
-
-- **BS Software Engineering** — Government College University Faisalabad; silver medalist, CGPA 3.78/4.00, Punjab merit scholarship recipient.
+- **BS Software Engineering** — Government College University Faisalabad (2019–2023), silver medalist, 3.78/4.00 CGPA, Punjab merit scholarship.
+- **Stanford Code in Place (2025 & 2026)** — volunteer Section Leader / mentor.
+- **Saylani Mass IT Training (2022–2023)** — former web development instructor; taught 500+ students.
 - **AWS Certified Cloud Practitioner** — Amazon Web Services.
-- **Stanford Code in Place** — volunteer mentorship in 2025 and section leadership in 2026.
-- **Saylani Mass IT Training (SMIT)** — former instructor; trained 500+ students in web development.
-- **Aspire Leaders Program** — leadership and professional development.
-- **Hackathons & innovation** — experience participating in AI, multimodal and software development hackathons.
 
-## Writing & Knowledge Sharing
+<details>
+<summary>More learning, credentials & community</summary>
 
-I share practical lessons about software engineering, AI, automation, search visibility and building technology for real businesses.
+- AWS re/Start graduate and ongoing cloud architecture learning.
+- Meta Front-End Developer and IBM Full Stack Software Developer coursework.
+- Aspire Leaders Program and Amal Career Prep Fellowship.
+- AI hackathons including IBM watsonx, Aria & Allegro Multimodal, and NASA Space Apps.
+- iSkills SEBT NEXT — ongoing SEO, GEO and digital growth training.
 
-- [**Medium articles**](https://medium.com/@umairazmatt)
-- [**LinkedIn posts and insights**](https://www.linkedin.com/in/umairazmat/)
-- [**My website and portfolio**](https://umairazmat.com/)
+</details>
 
-## GitHub Activity
+## 🤝 Connect & collaborate
 
-<div align="center">
-
-[![GitHub activity graph for Umair Azmat](https://github-readme-activity-graph.vercel.app/graph?username=umairazmat&bg_color=0D1117&color=50C878&line=50C878&point=FFFFFF&area=true&area_color=50C878&hide_border=true)](https://github.com/umairazmat)
-
-</div>
-
-## Let's Build Something Useful
-
-I'm open to conversations about remote engineering roles, AI and software projects, open-source collaborations, technical education and business automation.
-
-<div align="center">
+I share practical lessons on software engineering, AI, automation and building useful technology. I'm open to remote engineering roles, product collaborations, business automation and open-source contributions.
 
 [Website](https://umairazmat.com/) · [LinkedIn](https://www.linkedin.com/in/umairazmat/) · [Medium](https://medium.com/@umairazmatt) · [LeetCode](https://leetcode.com/u/uamirazmat/) · [X](https://x.com/umairazmatt) · [Email](mailto:umairazmatcareer@gmail.com)
 
 **Build useful technology. Keep learning. Share what you know.**
-
-</div>
