@@ -2,152 +2,122 @@
 
 # Umair Azmat
 
-**Full-Stack Software Engineer · React · Next.js · Node.js · AWS**
+**Full-Stack & AI Engineer · Technical Educator · Open-Source Builder**
 
-[![Profile Views](https://komarev.com/ghpvc/?username=umairazmat&label=Profile%20Views&color=ff6b9d&style=flat-square)](https://github.com/umairazmat)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/umairazmat/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-umairazmat.com-ff6b9d?style=flat-square&logo=About.me&logoColor=white)](https://umairazmat.com)
-[![Medium](https://img.shields.io/badge/Medium-Blog-12100E?style=flat-square&logo=medium)](https://medium.com/@umairazmatt)
+### Get Found. Automate. Convert. Scale.
 
-</div>
+Building production software, AI-powered systems and automation that solve real business problems.
 
----
+[![Website](https://img.shields.io/badge/Website-umairazmat.com-000080?style=for-the-badge&logo=googlechrome&logoColor=white)](https://umairazmat.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-000080?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umairazmat/)
+[![Medium](https://img.shields.io/badge/Medium-Read-50C878?style=for-the-badge&logo=medium&logoColor=000080)](https://medium.com/@umairazmatt)
+[![Email](https://img.shields.io/badge/Email-Let's_Talk-50C878?style=for-the-badge&logo=gmail&logoColor=000080)](mailto:umairazmatcareer@gmail.com)
 
-## About
+**3+ years of professional engineering · 500+ students trained · Stanford Code in Place 2025 & 2026**
 
-Most applications work in demos. Fewer survive real users, real data, and real business pressure.
-
-I'm a Full-Stack Engineer with **3+ years** shipping production systems — not prototypes. I've worked on platforms where a broken API meant a broken business, and where a bad architecture decision meant a six-month rewrite. That context shapes how I write code.
-
-What I actually do:
-- Build frontend systems in **React / Next.js** that scale beyond the first release
-- Design **Node.js / Python backends** with database-backed business logic that's built to be maintained
-- Deploy on **AWS** with real CI/CD — not just "works on my machine"
-- Integrate **AI-powered features** that solve real user problems
-- Mentor engineers — taught **500+ students**, mentored globally at **Stanford Code in Place**
-
-Currently deepening expertise in **cloud architecture**, **system design**, and **advanced state management patterns**.
-
----
-
-## Tech Stack
-
-<div align="center">
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-**Backend & Databases**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Cloud, DevOps & AI**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+Lahore, Pakistan · Collaborating across borders
 
 </div>
 
 ---
 
-## GitHub Stats
+## About Me
+
+I'm a software engineer working at the intersection of **full-stack development, artificial intelligence, automation and digital business growth**.
+
+My professional experience includes production software for electric mobility, real-time telemetry, enterprise platforms and AI-powered applications. I enjoy taking ideas from requirements and architecture through implementation, deployment and continuous improvement.
+
+Outside engineering, I teach technology, contribute educational resources and explore how businesses can use AI, search visibility and software to solve everyday problems.
+
+I believe technology should be useful, reliable and easy to maintain—not complicated for its own sake.
+
+## What I Do
+
+| Area | Focus |
+| :--- | :--- |
+| **Software Engineering** | Full-stack web applications, SaaS, APIs, dashboards and real-time systems |
+| **AI & Automation** | AI integrations, intelligent workflows, chatbots and AI agent development |
+| **Search & Digital Growth** | Technical SEO, niche research, GEO, AEO and AI search visibility |
+| **Cloud & Infrastructure** | AWS, Docker, CI/CD, deployment and scalable architecture |
+| **Technical Education** | Mentorship, web development training and accessible technical content |
+| **Open Source & Products** | Developer resources, practical tools and independent software products |
+
+## Selected Work
+
+| Project | Domain | Technologies |
+| :--- | :--- | :--- |
+| **EV Charging Station Management System** | Electric mobility and smart infrastructure | React, Next.js, Node.js, MongoDB, WebSockets |
+| **EV Diagnostics & Telemetry Platform** | Automotive and embedded systems | React, TypeScript, FastAPI, WebSockets |
+| **Enterprise Real Estate Platform** | PropTech and enterprise software | Angular, Node.js, REST APIs |
+| **IELTS Bands Master** | AI and educational technology | Streamlit, Transformers, spaCy, Hugging Face |
+| **Rescure** | AI and emergency response | React Native, Rhymes.AI, GitHub |
+
+> Some professional projects are confidential. I can discuss relevant experience and non-confidential architecture or engineering decisions without exposing proprietary code or client data.
+
+## Currently Building & Exploring
+
+| Initiative | Focus | Status |
+| :--- | :--- | :--- |
+| **AI-native Personal CRM** | Lead capture, follow-ups, opportunity management and MCP-enabled workflows | MVP planning |
+| **UmairAzmat.com 2.0** | Personal brand, technical SEO, GEO, AEO, AI visibility and lead generation | Revamp planned |
+| **AI Automation Lab** | Practical lead automation, CRM workflows, assistants and business use cases | Exploring |
+| **Open-Source Education** | Refreshing and expanding MERN learning resources | Existing repository; refresh planned |
+
+## Open Source & Community
+
+- [**SMIT-WMA-6-A**](https://github.com/umairazmat/SMIT-WMA-6-A) — MERN stack course materials and examples from my time teaching at Saylani Mass IT Training.
+- [**Explore my repositories**](https://github.com/umairazmat?tab=repositories) — software projects, experiments and learning resources.
+- Interested in building accessible developer tools, AI integrations and practical open-source applications.
+
+## Technical Toolkit
+
+**Technologies I work with**
+
+| Category | Technologies |
+| :--- | :--- |
+| Languages | JavaScript, TypeScript, Python, SQL, C# |
+| Frontend | React, Next.js, Angular, Redux, Tailwind CSS, Vite |
+| Backend | Node.js, Express, NestJS, FastAPI, REST APIs, WebSockets |
+| Databases & ORM | PostgreSQL, MongoDB, Prisma, TypeORM |
+| Cloud & DevOps | AWS, Docker, Git, GitHub Actions, CI/CD |
+| AI & Applications | OpenAI APIs, LLM integration, Streamlit, Hugging Face |
+| Desktop & Architecture | Electron, modular architecture, authentication, RBAC |
+
+**Currently deepening my knowledge:** AI agents, Model Context Protocol (MCP), retrieval-augmented generation (RAG), cloud architecture, system design and intelligent automation.
+
+## Education, Credentials & Mentorship
+
+- **BS Software Engineering** — Government College University Faisalabad; silver medalist, CGPA 3.78/4.00, Punjab merit scholarship recipient.
+- **AWS Certified Cloud Practitioner** — Amazon Web Services.
+- **Stanford Code in Place** — volunteer mentorship in 2025 and section leadership in 2026.
+- **Saylani Mass IT Training (SMIT)** — former instructor; trained 500+ students in web development.
+- **Aspire Leaders Program** — leadership and professional development.
+- **Hackathons & innovation** — experience participating in AI, multimodal and software development hackathons.
+
+## Writing & Knowledge Sharing
+
+I share practical lessons about software engineering, AI, automation, search visibility and building technology for real businesses.
+
+- [**Medium articles**](https://medium.com/@umairazmatt)
+- [**LinkedIn posts and insights**](https://www.linkedin.com/in/umairazmat/)
+- [**My website and portfolio**](https://umairazmat.com/)
+
+## GitHub Activity
 
 <div align="center">
 
-<table>
-  <tr>
-    <td>
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=umairazmat&show_icons=true&theme=radical&count_private=true&include_all_commits=true" />
-    </td>
-    <td>
-      <img src="https://streak-stats.demolab.com?user=umairazmat&theme=radical&hide_border=true&background=0D1117&fire=ff6b9d&ring=ff6b9d&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ff6b9d" alt="Streak Stats" />
-    </td>
-  </tr>
-</table>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=umairazmat&layout=compact" />
+[![GitHub activity graph for Umair Azmat](https://github-readme-activity-graph.vercel.app/graph?username=umairazmat&bg_color=0D1117&color=50C878&line=50C878&point=FFFFFF&area=true&area_color=50C878&hide_border=true)](https://github.com/umairazmat)
+
 </div>
 
----
+## Let's Build Something Useful
 
-## GitHub Trophies
-
-<div align="center">
-
-[![Trophies](https://github-profile-trophy.vercel.app/?username=umairazmat&theme=radical&no-frame=true&no-bg=true&margin-w=6&margin-h=6&row=2&column=4)](https://github.com/umairazmat)
-
-</div>
-
----
-
-## Contribution Graph
+I'm open to conversations about remote engineering roles, AI and software projects, open-source collaborations, technical education and business automation.
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=umairazmat&bg_color=0D1117&color=c9d1d9&line=ff6b9d&point=ff6b9d&area=true&area_color=ff6b9d&hide_border=true)](https://github.com/umairazmat)
+[Website](https://umairazmat.com/) · [LinkedIn](https://www.linkedin.com/in/umairazmat/) · [Medium](https://medium.com/@umairazmatt) · [LeetCode](https://leetcode.com/u/uamirazmat/) · [X](https://x.com/umairazmatt) · [Email](mailto:umairazmatcareer@gmail.com)
 
-</div>
-
----
-
-## What I've Shipped
-
-| Project | Domain | Stack |
-|---|---|---|
-| **EV Charging Station Management System** | Electric Mobility / Smart Infrastructure | React · Next.js · Node.js · MongoDB · WebSockets |
-| **EV Diagnostics & Telemetry Platform** | Automotive / Embedded Systems | React Vite · TypeScript · FastAPI · WebSockets |
-| **Enterprise Real Estate Platform** | Property Tech / SaaS | Angular · Node.js · REST APIs |
-| **IELTS Bands Master** | AI / EdTech | Streamlit · Transformers · spaCy · HuggingFace |
-| **Rescure** | AI / Emergency Response | React Native · Rhymes.AI · GitHub |
-
-> ⚠️ Most production work is under NDA — architecture walkthroughs available on request at [umairazmat.com](https://umairazmat.com)
-
----
-
-## Engineering Principles
-
-```
-Build fewer things. Build them right.
-Clarity over cleverness.
-Ownership from requirements to production.
-Documentation is part of the product.
-```
-
----
-
-## Highlights
-
-- 🎓 **Silver Medalist** — BS Software Engineering, CGPA 3.78/4.00 (Full Government Scholarship)
-- 🏫 **Stanford Code in Place** — Selected from 2,000+ applicants as Section Leader Mentor (2025)
-- 👨‍🏫 **Saylani Mass IT Training** — Instructed 500+ students across the full web stack
-- 🌍 **Remote-first** — 2+ years on distributed, async-friendly teams
-- 🏆 **Hackathons** — Pak AI Angels GenAI · Aria & Allegro Multimodal · IBM Watson · NASA
-
----
-
-## Connect
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:umairazmatcareer@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umairazmat/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://umairazmat.com)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@umairazmatt)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/uamirazmat/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/umairazmatt)
-
-**Open to remote full-stack roles · Available for mentorship · Let's build something real.**
+**Build useful technology. Keep learning. Share what you know.**
 
 </div>
