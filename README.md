@@ -19,14 +19,23 @@ I'm Umair Azmat, a full-stack software engineer at Venturetronics, building prod
 
 **In tech since 2017 · 3+ years of full-time software engineering · 500+ students taught · Stanford Code in Place, 2025 & 2026**
 
-My journey started with WordPress and digital marketing in 2017, progressed through MERN stack development and teaching, and grew into production software engineering in 2023. Today, I'm bringing engineering, AI automation and search visibility together to solve business problems.
+My journey started with WordPress and digital marketing in 2017, progressed through MERN stack development and teaching, and grew into production software engineering in 2023. Today, I bring software engineering, AI automation and search visibility together to help businesses get discovered, capture opportunities and streamline operations.
 
 ## 🛠️ What I work on
 
 - **Full-stack engineering:** React, Next.js, Angular, TypeScript, Node.js, NestJS, Python, FastAPI, PostgreSQL, MongoDB, REST APIs and WebSockets.
 - **Cloud & architecture:** AWS, Docker, CI/CD, system design, authentication and role-based access control.
 - **AI & automation:** LLM integrations, AI-powered applications, chatbots and automated workflows; developing deeper skills in AI agents, Model Context Protocol (MCP) and retrieval-augmented generation (RAG).
-- **Search & growth:** technical search engine optimization (SEO), keyword research, generative engine optimization (GEO), answer engine optimization (AEO) and AI search visibility.
+- **Web & growth engineering:** WordPress, search-friendly websites, landing pages, analytics integration and conversion-focused user experiences.
+
+## 🔎 SEO, GEO & AI search visibility
+
+I approach search visibility as an engineering and content problem: make a business easy to discover, understand, trust and contact. My work and ongoing learning focus on:
+
+- **SEO (Search Engine Optimization):** niche and keyword research, search intent, keyword clustering, topical mapping, on-page and technical SEO.
+- **Local SEO & Google Business Profile (GBP / GMB):** local intent, business listings, service and location pages, consistent business information and authentic reviews.
+- **GEO (Generative Engine Optimization) & AEO (Answer Engine Optimization):** clear entity information, structured content, helpful answers, credible sources and discoverability in ChatGPT, Gemini, Perplexity and Google AI Overviews.
+- **Measurement & improvement:** Google Search Console, Google Analytics (GA4), Ahrefs, Semrush and SERP analysis; exploring Microsoft Clarity for user experience insights.
 
 ## 🚀 Selected work
 
@@ -37,15 +46,12 @@ My journey started with WordPress and digital marketing in 2017, progressed thro
 | Enterprise Real Estate Platform | Property management and business workflows |
 | IELTS Bands Master | AI-assisted writing evaluation and feedback |
 | Rescure | AI-powered emergency response hackathon project |
-| [SMIT-WMA-6-A](https://github.com/umairazmat/SMIT-WMA-6-A) | Open-source MERN stack course materials and examples |
 
 *Production work may be confidential. Public projects and experiments: [GitHub repositories](https://github.com/umairazmat?tab=repositories) · [Devpost](https://devpost.com/umairazmatdev).*
 
-## 🔭 What I'm building towards
+## 📚 Open source
 
-- **AI-native CRM** — designing an MCP-enabled system for leads, follow-ups and sales opportunities.
-- **UmairAzmat.com 2.0** — rebuilding my personal website around discoverability, technical content and business growth.
-- **Open-source education** — refreshing MERN resources and exploring practical AI automation tools.
+[**SMIT-WMA-6-A**](https://github.com/umairazmat/SMIT-WMA-6-A) — MERN stack course materials, code examples and learning resources from my time teaching at Saylani Mass IT Training.
 
 ## 🎓 Education & recognition
 
@@ -67,8 +73,8 @@ My journey started with WordPress and digital marketing in 2017, progressed thro
 
 ## 🤝 Connect & collaborate
 
-I share practical lessons on software engineering, AI, automation and building useful technology. I'm open to remote engineering roles, product collaborations, business automation and open-source contributions.
+I collaborate with businesses and founders on full-stack software, AI integrations, automation, search-friendly websites and organic growth. I'm also open to product partnerships, open-source collaboration, technical education and relevant remote engineering opportunities.
 
-[Website](https://umairazmat.com/) · [LinkedIn](https://www.linkedin.com/in/umairazmat/) · [Medium](https://medium.com/@umairazmatt) · [LeetCode](https://leetcode.com/u/uamirazmat/) · [X](https://x.com/umairazmatt) · [Email](mailto:umairazmatcareer@gmail.com)
+[Website](https://umairazmat.com/) · [LinkedIn](https://www.linkedin.com/in/umairazmat/) · [Medium](https://medium.com/@umairazmatt) · [LeetCode](https://leetcode.com/u/umairazmatt/) · [X](https://x.com/umairazmatt) · [Email](mailto:umairazmatcareer@gmail.com)
 
 **Build useful technology. Keep learning. Share what you know.**
